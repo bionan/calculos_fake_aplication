@@ -9,7 +9,7 @@ namespace Calculos
     /// <summary>
     /// Classe que implementa operações aritméticas básicas.
     /// </summary>
-    public class Aritmetica
+    public static class Aritmetica
     {
         /// <summary>
         /// Enumeração que define os tipos de conversão de temperatura.
