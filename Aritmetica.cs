@@ -11,7 +11,7 @@ namespace Calculos
     /// </summary>
     public static class Aritmetica
     {
-        
+
         /// <summary>
         /// Método que realiza a soma de dois números inteiros.
         /// </summary>
@@ -32,6 +32,17 @@ namespace Calculos
         public static int Subtrair(int a, int b)
         {
             return a - b;
+        }
+        
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="a"></param>
+        /// <param name="b"></param>
+        /// <returns>Retorna o produto dos números a e b</returns>
+        public static int Multiply(int a, int b)
+        {
+            return a * b;
         }
     }
 }
