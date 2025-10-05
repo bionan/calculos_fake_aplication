@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
-using System.Threading.Tasks;       
+using System.Threading.Tasks;
 
 namespace Calculos
 {
@@ -17,7 +17,17 @@ namespace Calculos
             CelsiusParaFahrenheit,
             FahrenheitParaCelsius
         }
-        
+
+        /// <summary>
+        /// tipo de conversão de distância
+        /// </summary>
+        public enum ConversaoDistancia
+        {
+            Nulo = 0,
+            QuilometrosParaMilhas,
+            MilhasParaQuilometros
+        }
+
         /// <summary>
         /// Classe que implementa operações de conversão.
         /// </summary>
@@ -35,5 +45,29 @@ namespace Calculos
                     throw new ArgumentException("Tipo de conversão inválido.");
             }
         }
+
+        /// <summary>
+        /// Converte distância entre quilómetros e milhas.
+        /// </summary>
+        /// <param name="distancia"></param>
+        /// <param name="tipoConversao"></param>
+        /// <returns>Retorna o resultado da conversão</returns>
+        /// <exception cref="ArgumentException"></exception>
+        public static double ConverterDistancia(double distancia, ConversaoDistancia tipoConversao)
+        {
+            switch (tipoConversao)
+            {
+                case ConversaoDistancia.QuilometrosParaMilhas:
+                    return distancia * 0.621371;
+                case ConversaoDistancia.MilhasParaQuilometros:
+                    return distancia / 0.621371;
+                default:
+                    throw new ArgumentException("Tipo de conversão inválido.");
+            }
+        }
+
     }
+    
+
+
 }   
