@@ -11,11 +11,23 @@ namespace Calculos
     /// </summary>
     public class Aritmetica
     {
+        /// <summary>
+        /// Método que realiza a soma de dois números inteiros.
+        /// </summary>
+        /// <param name="a"></param>
+        /// <param name="b"></param>
+        /// <returns>Retorna a soma de 2 números</returns>
         public int Somar(int a, int b)
         {
             return a + b;
         }
 
+        /// <summary>
+        /// Método que realiza a subtração de dois números inteiros.
+        /// </summary>
+        /// <param name="a"></param>
+        /// <param name="b"></param>
+        /// <returns>Retorna a subtração de 2 números</returns>
         public int Subtrair(int a, int b)
         {
             return a - b;
