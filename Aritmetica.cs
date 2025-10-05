@@ -11,15 +11,7 @@ namespace Calculos
     /// </summary>
     public static class Aritmetica
     {
-        /// <summary>
-        /// Enumeração que define os tipos de conversão de temperatura.
-        /// </summary>
-        public enum ConversaoTemperatura
-        {
-            Nulo = 0,
-            CelsiusParaFahrenheit,
-            FahrenheitParaCelsius
-        }
+        
         /// <summary>
         /// Método que realiza a soma de dois números inteiros.
         /// </summary>
@@ -40,19 +32,6 @@ namespace Calculos
         public static int Subtrair(int a, int b)
         {
             return a - b;
-        }
-
-        public static double ConverterTemperatura(double temperatura, ConversaoTemperatura tipoConversao)
-        {
-            switch (tipoConversao)
-            {
-                case ConversaoTemperatura.CelsiusParaFahrenheit:
-                    return (temperatura * 9 / 5) + 32;
-                case ConversaoTemperatura.FahrenheitParaCelsius:
-                    return (temperatura - 32) * 5 / 9;
-                default:
-                    throw new ArgumentException("Tipo de conversão inválido.");
-            }
         }
     }
 }

@@ -12,6 +12,11 @@ namespace Calculos
         {
             Console.WriteLine("Aplicação Cálculos");
 
+            Console.WriteLine("Soma: " + new Aritmetica().Somar(10, 20));
+            Console.WriteLine("Subtração: " + new Aritmetica().Subtrair(10, 20));
+            Console.WriteLine("Celsius para Fahrenheit: " + new Aritmetica().ConverterTemperatura(0, Aritmetica.ConversaoTemperatura.CelsiusParaFahrenheit));
+            Console.WriteLine("Fahrenheit para Celsius: " + new Aritmetica().ConverterTemperatura(32, Aritmetica.ConversaoTemperatura.FahrenheitParaCelsius));
+
             Console.ReadKey();
         }
     }
